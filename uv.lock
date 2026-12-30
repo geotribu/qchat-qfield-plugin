@@ -197,16 +197,16 @@ wheels = [
 
 [[package]]
 name = "pytest-qfield"
-version = "0.12.0"
+version = "0.13.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pytest-qgis" },
     { name = "pytest-qt" },
     { name = "qfield-fetch" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/67/84/b2306389f37474e161e179ed50d1bc5e529a4b73389dfde319a13ecc93c9/pytest_qfield-0.12.0.tar.gz", hash = "sha256:8b95944739293be5b4c5795b775d13151ce5a88fd772a80cd800742f5200dd22", size = 38964, upload-time = "2026-11-13T09:38:42.612Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/3e/be/2a8bd351e97a44e35c39d2ceecbc3b2861cc3d78535ed17263c4ce779ce7/pytest_qfield-0.13.0.tar.gz", hash = "sha256:746c2a883239c4066dffbbd49bf1c7b0ba750b32fb3851c82c1ba77dd6562905", size = 45854, upload-time = "2026-11-27T12:27:12.296Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/1b/84/78dc7bf0bb546c4f10758be5d0fcbcd65154de9bc137e73c5ffb92da7b2a/pytest_qfield-0.12.0-py3-none-any.whl", hash = "sha256:8200cc84b9aa7fd972855a35f9b370f764a7b9595ee1adcbfd94a4350cdd549e", size = 39150, upload-time = "2026-11-13T09:38:40.529Z" },
+    { url = "https://files.pythonhosted.org/packages/be/b6/b5efb0b23e25849ae92052ccb7e590a8255fc8257847dcccb91598e47300/pytest_qfield-0.13.0-py3-none-any.whl", hash = "sha256:2b822e7f8d61bd6676ffdeb6c3ed6a639a5ba6632f721ecdcbf1699522980ef9", size = 44902, upload-time = "2026-11-27T12:27:11.178Z" },
 ]
 
 [[package]]
@@ -251,7 +251,7 @@ dev = [
 [package.metadata.requires-dev]
 dev = [
     { name = "pytest", specifier = ">=9.2.0" },
-    { name = "pytest-qfield", specifier = ">=0.12.0" },
+    { name = "pytest-qfield", specifier = ">=0.13.0" },
 ]
 
 [[package]]

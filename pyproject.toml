@@ -9,7 +9,7 @@ dependencies = []
 [dependency-groups]
 dev = [
     "pytest>=9.2.0",
-    "pytest-qfield>=0.12.0",
+    "pytest-qfield>=0.13.0",
 ]
 
 [tool.pytest.ini_options]
