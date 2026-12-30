@@ -237,7 +237,7 @@ wheels = [
 
 [[package]]
 name = "qchat-qfield-plugin"
-version = "1.8"
+version = "1.9"
 source = { virtual = "." }
 
 [package.dev-dependencies]
