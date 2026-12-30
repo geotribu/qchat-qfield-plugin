@@ -36,7 +36,7 @@ jobs:
           - stable-trixie
         qfield-refs:
           # list the QField branches to test against
-          - release-4_3
+          - release-4_4
           - master
       fail-fast: false
 
